@@ -1,0 +1,2 @@
+[console_scripts]
+run_crew = job_posting_creator.main:run
